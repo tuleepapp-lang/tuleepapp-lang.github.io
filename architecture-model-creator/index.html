@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architecture Model Creator – Tuleepapp</title>
+<meta name="description" content="Turn a house photo or your plot size into a furnished 3D model with floor plans for every floor, or draw your own floor plan. Download a PDF or print it.">
+<style>
+  :root{--ink:#121419;--sub:#5d6470;--line:rgba(18,20,25,.08);--card:rgba(255,255,255,.82);
+        --iri:linear-gradient(135deg,#F472B6,#FDBA74 35%,#A78BFA 68%,#38BDF8)}
+  *{box-sizing:border-box}
+  body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:var(--ink);
+       background:linear-gradient(180deg,#BBD3E2 0%,#DCE7EE 38%,#F3F5F8 72%) fixed;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:0 22px}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+  .logo{width:38px;height:38px;border-radius:12px;background:var(--iri);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(139,92,246,.3)}
+  .navlink{color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.85);border:1px solid var(--line)}
+  header{text-align:center;padding:40px 0 26px}
+  .icon{width:120px;height:120px;border-radius:27px;box-shadow:0 12px 26px rgba(30,50,80,.2)}
+  h1{font-size:clamp(34px,6vw,54px);line-height:1.05;letter-spacing:-.035em;margin:18px 0 10px;font-weight:800}
+  .lead{font-size:clamp(17px,2.2vw,20px);color:var(--sub);max-width:640px;margin:0 auto}
+  .tag{display:inline-block;margin-top:16px;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;background:var(--ink);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:26px 0}
+  .card{padding:20px;border-radius:22px;background:var(--card);border:1px solid rgba(255,255,255,.9);box-shadow:0 12px 32px rgba(40,60,80,.08)}
+  .card b{display:block;font-size:17px;margin-bottom:4px}
+  .card p{margin:0;color:var(--sub);font-size:15px;line-height:1.45}
+  .emoji{font-size:26px;display:block;margin-bottom:8px}
+  .links{text-align:center;margin:10px 0 0}
+  .links a{display:inline-block;margin:6px;padding:12px 20px;border-radius:999px;background:rgba(255,255,255,.9);border:1px solid var(--line);
+           color:var(--ink);font-weight:600;text-decoration:none}
+  footer{padding:36px 0 48px;text-align:center;color:#737b87;font-size:14px}
+  footer a{color:#737b87}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="../">
+      <span class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span>
+      Tuleepapp
+    </a>
+    <a class="navlink" href="mailto:tuleepapp@gmail.com">Contact</a>
+  </nav>
+
+  <header>
+    <img class="icon" src="icon.png" alt="Architecture Model Creator icon">
+    <h1>Architecture Model Creator</h1>
+    <p class="lead">Turn a house photo or your plot size into a furnished 3D model with a floor plan for every floor – or draw your own floor plan. Then download a PDF or print it.</p>
+    <span class="tag">iPhone &amp; iPad</span>
+  </header>
+
+  <div class="grid">
+    <div class="card"><span class="emoji">📷</span><b>Photo to 3D</b><p>Upload or take a photo of a house. Floors, roof and colours are read on your device.</p></div>
+    <div class="card"><span class="emoji">📐</span><b>Plot to 3D</b><p>Enter width × depth in feet or total area in sq ft, with setbacks, floors and bedrooms.</p></div>
+    <div class="card"><span class="emoji">✏️</span><b>Draw your own plan</b><p>Rooms, walls, doors, windows and 36 furniture items on a 1-ft grid, then see it in 3D.</p></div>
+    <div class="card"><span class="emoji">🏠</span><b>House, villa, farmhouse, apartment, office</b><p>Ground, first, second floor… every floor planned and furnished.</p></div>
+    <div class="card"><span class="emoji">🎨</span><b>7 front &amp; 7 roof designs</b><p>Modern, Classic, Brick, Stone and more; flat, terrace, gable, hip, butterfly and barn roofs.</p></div>
+    <div class="card"><span class="emoji">🖨️</span><b>PDF, image &amp; print</b><p>3D view, site map, floor plans with sizes and a room list – save, share or print.</p></div>
+    <div class="card"><span class="emoji">🌍</span><b>10 languages</b><p>English, Portuguese, Arabic, Hindi, Turkish, French, Spanish, German, Chinese and Japanese.</p></div>
+  </div>
+
+  <div class="links">
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="mailto:tuleepapp@gmail.com?subject=Architecture%20Model%20Creator">Support: tuleepapp@gmail.com</a>
+  </div>
+
+  <footer>
+    © 2026 Tuleepapp · <a href="../">All apps</a> · <a href="privacy-policy.html">Privacy Policy</a>
+  </footer>
+</div>
+</body>
+</html>
