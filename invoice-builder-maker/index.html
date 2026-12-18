@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Builder &amp; Maker – Tuleepapp</title>
+<meta name="description" content="Make invoices, estimates and quotes on your iPhone with 88 free templates. Track payments and share a PDF.">
+<link rel="icon" href="icon.png">
+<style>
+  :root{--ink:#121419;--sub:#5d6470;--line:rgba(18,20,25,.08);--card:rgba(255,255,255,.82);
+        --iri:linear-gradient(135deg,#F472B6,#FDBA74 35%,#A78BFA 68%,#38BDF8)}
+  *{box-sizing:border-box}
+  body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:var(--ink);
+       background:linear-gradient(180deg,#BBD3E2 0%,#DCE7EE 38%,#F3F5F8 72%) fixed;min-height:100vh}
+  .wrap{max-width:960px;margin:0 auto;padding:0 22px}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+  .logo{width:38px;height:38px;border-radius:12px;background:var(--iri);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(139,92,246,.3)}
+  .navlink{color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.85);border:1px solid var(--line)}
+  header{padding:56px 0 40px;text-align:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.85);border:1px solid var(--line)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--iri)}
+  h1{font-size:clamp(40px,7vw,68px);line-height:1.02;letter-spacing:-.035em;margin:18px 0 14px;font-weight:800}
+  h1 span{background:var(--iri);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:clamp(17px,2.2vw,21px);color:var(--sub);max-width:620px;margin:0 auto}
+  h2{font-size:26px;letter-spacing:-.02em;margin:24px 0 16px}
+  .apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+  .app{display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:24px;background:var(--card);border:1px solid rgba(255,255,255,.9);
+       box-shadow:0 12px 32px rgba(40,60,80,.09);text-decoration:none;color:var(--ink);transition:transform .15s}
+  a.app:hover{transform:translateY(-2px)}
+  .icon{width:72px;height:72px;border-radius:17px;flex:none;box-shadow:0 6px 14px rgba(30,50,80,.18);object-fit:cover}
+  .icon.soon{background:linear-gradient(135deg,#e7ecf3,#cfd8e3);display:flex;align-items:center;justify-content:center;font-size:30px}
+  .app b{font-size:18px;display:block;line-height:1.25}
+  .app p{margin:6px 0 10px;color:var(--sub);font-size:15px;line-height:1.45}
+  .tag{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--ink);color:#fff}
+  .tag.soon{background:#E8EAEE;color:var(--sub)}
+  .about{margin:40px 0 0;padding:26px;border-radius:24px;background:var(--card);border:1px solid rgba(255,255,255,.9);box-shadow:0 12px 32px rgba(40,60,80,.08)}
+  .about p{margin:0 0 10px;color:var(--sub)}
+  .about a{color:var(--ink);font-weight:600}
+  footer{padding:40px 0 48px;text-align:center;color:#737b87;font-size:14px}
+  footer a{color:#737b87}
+  .hero{padding:40px 0 28px;text-align:center}
+  .hero .icon{width:120px;height:120px;border-radius:27px}
+  .hero h1{font-size:clamp(32px,5.5vw,52px);line-height:1.08}
+  .policy{max-width:720px;margin:0 auto}
+  .policy h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:24px 0 6px}
+  .policy h2,.about h2{font-size:20px;margin:26px 0 6px}
+  .about ul{margin:0;padding-left:20px;color:var(--sub)}
+  .about li{margin:6px 0}
+  .about p{overflow-wrap:anywhere}
+  .date{color:var(--sub);margin:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="../">
+      <span class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg></span>
+      Tuleepapp
+    </a>
+    <a class="navlink" href="mailto:tuleepapp@gmail.com">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <img class="icon" src="icon.png" alt="Invoice Builder &amp; Maker icon">
+    <h1>Invoice Builder &amp; Maker</h1>
+    <p class="lead">Make an invoice, estimate or quote on your iPhone, then send it as a PDF.</p>
+  </header>
+
+  <section class="about" style="margin-top:0">
+    <h2 style="margin-top:0">What you can do</h2>
+    <ul>
+      <li>88 free templates, with your own colours, logo and signature</li>
+      <li>Invoices, estimates and quotes. Turn an estimate into an invoice</li>
+      <li>Totals, discount, tax and shipping worked out for you</li>
+      <li>Saved clients and items, so the next invoice is quicker</li>
+      <li>Record payments and see who still owes you</li>
+      <li>Expenses, income and reports</li>
+      <li>Save, share, email or print a PDF</li>
+      <li>16 languages</li>
+    </ul>
+    <p style="margin:16px 0 0">The app is free and shows ads.</p>
+  </section>
+
+  <section class="about" style="margin-top:20px">
+    <h2 style="margin-top:0">Support</h2>
+    <p style="margin:0">Questions or feedback? Email <a href="mailto:tuleepapp@gmail.com">tuleepapp@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    © 2026 Tuleepapp ·
+    <a href="../">All apps</a> ·
+    <a href="privacy-policy.html">Privacy Policy</a>
+  </footer>
+</div>
+</body>
+</html>
